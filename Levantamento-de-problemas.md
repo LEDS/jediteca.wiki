@@ -1,6 +1,4 @@
-#Levantamento de problemas
-
-## Entendo o problema 
+#Problemas identificados
 * Não sabe quantos livros tem. 
 * Não ter certeza de quem pegou os livros.
 * Sem controle de prazo. 
