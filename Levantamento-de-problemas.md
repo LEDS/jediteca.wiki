@@ -45,8 +45,11 @@ Basicamente, pesquisas quantitativas têm o objetivo de gerar e mensurar dados q
 ![](https://github.com/LEDS/jediteca/blob/master/images/EntradaSa%C3%ADdaLivros.png)
 ![](https://github.com/LEDS/jediteca/blob/master/images/Japegoulivroemprestado.png)
 ![](https://github.com/LEDS/jediteca/blob/master/images/NaoEncontraroslivros.png)
-![](https://github.com/LEDS/jediteca/blob/master/images/EmprestimoLivros.png)
-![](https://github.com/LEDS/jediteca/blob/master/images/EmprestimoLivros.png)
+![](https://github.com/LEDS/jediteca/blob/master/images/PatrimonioTotal_PatrimonioEmprestado.png)
+![](https://github.com/LEDS/jediteca/blob/master/images/Qualoseunivel.png)
+![](https://github.com/LEDS/jediteca/blob/master/images/SituacaoUsuario.png)
+![](https://github.com/LEDS/jediteca/blob/master/images/TotalEmprestimoMes.png)
+![](https://github.com/LEDS/jediteca/blob/master/images/VoceDevolveu.png)
 
 
 __Perfil do Usuário__:
