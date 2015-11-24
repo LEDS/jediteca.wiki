@@ -41,6 +41,12 @@ Afim de verificar a necessidade e a demanda de se implementar um projeto do tipo
 
 Basicamente, pesquisas quantitativas têm o objetivo de gerar e mensurar dados que serão apresentados em forma de tabelas, gráficos ou estatísticas, afim de possibilitar conclusões baseadas na confirmação ou não de hipóteses previamente definidas. Por outro lado, pesquisas que geram dados qualitativos objetivam a compreensão, explanação e interpretação dos fenômenos. As pesquisas qualitativas visam explicar questões de natureza subjetiva, que não se enquadram em respostas pré-definidas. Abaixo, apresentamos os dados obtidos através das pesquisas com o usuário dos livros do Leds:
 
+![](https://github.com/LEDS/jediteca/blob/master/images/EmprestimoLivros.png)
+![](https://github.com/LEDS/jediteca/blob/master/images/EntradaSa%C3%ADdaLivros.png)
+![](https://github.com/LEDS/jediteca/blob/master/images/Japegoulivroemprestado.png)
+![](https://github.com/LEDS/jediteca/blob/master/images/NaoEncontraroslivros.png)
+![](https://github.com/LEDS/jediteca/blob/master/images/EmprestimoLivros.png)
+![](https://github.com/LEDS/jediteca/blob/master/images/EmprestimoLivros.png)
 
 
 __Perfil do Usuário__:
