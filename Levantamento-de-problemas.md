@@ -41,33 +41,30 @@ Afim de verificar a necessidade e a demanda de se implementar um projeto do tipo
 
 Basicamente, pesquisas quantitativas têm o objetivo de gerar e mensurar dados que serão apresentados em forma de tabelas, gráficos ou estatísticas, afim de possibilitar conclusões baseadas na confirmação ou não de hipóteses previamente definidas. Por outro lado, pesquisas que geram dados qualitativos objetivam a compreensão, explanação e interpretação dos fenômenos. As pesquisas qualitativas visam explicar questões de natureza subjetiva, que não se enquadram em respostas pré-definidas. Abaixo, apresentamos os dados obtidos através das pesquisas com o usuário dos livros do Leds:
 
-Perfil do Usuário
+__Perfil do Usuário__:
 
-1 °Youngling
+__Youngling__
 
 João , tem 20 anos, estudante de  sistema de informação, está  no inicio do curso com  matérias do 1°e 3° período, possui uma rotina cheia durante a semana com aulas e projetos na parte da manhã e tarde. Durante a noite estuda para os projetos e disciplinas da  faculdade. Não gosta muito de ler e busca informações na internet, tento mais acesso à leitura digital voltada para área técnica. Nos momentos de lazer, gosta de jogos, comer, dormir e ficar sem fazer nada. 
 
+__Cavaleiro Jedi__
 
-2°  Cavaleiro Jedi
+Carlos Eduardo, tem 24 anos, estudante de sistema de informação está concluindo o curso com matérias do 7° e 8° período, possui  uma rotina cheia que durante a semana é dividida  entre o trabalho e a faculdade. Estuda durante a manhã, trabalha à tarde e, às vezes, à noite. Quando não trabalha a noite, estuda. Sua leitura se dá pela demanda do trabalho ou da faculdade. Por isso, procura por literaturas técnicas. 
 
-Carlos Eduardo, tem 24 anos, estudante de sistema de informação está concluindo o curso com matérias do 7° e 8° período, possui  uma rotina cheia que durante a semana é dividida  entre o trabalho e a faculdade. Estuda durante a manhã, trabalha à tarde e, às vezes, à noite. Quando não trabalha a noite, estuda. Sua leitura se dá pela demanda do trabalho ou da faculdade. Por isso, procura por literaturas técnicas.
- 
-
-3° Mestre Jedi
+__Mestre Jedi__
 
 Paulo, tem  30 anos, professor Mestre do curso de sistema de  informação do  IFES,  trabalha sob regime de dedicação exclusiva. Na parte da manhã, está lecionando; no período da tarde, está envolvido com projetos de extensão, pesquisas, ou escrevendo artigos científicos. Gosta de ler e tem preferência pela leitura técnica. Usa tanto o formato digital quanto o impresso, dependendo do tempo e do lugar. Procura estar sempre atualizado com novas tecnologias. Nos momentos de lazer, gosta de descansar e tem leitura como hobby.
 
-
-Levantamento de problemas após o questionário e pesquisa
+##Levantamento de problemas após o questionário e pesquisa
  
-- Organização dos títulos;
-- Acervo digital (catálogo com sinopse, comentários e avaliação de quem já o leu);
-- Sistema de cadastramento do assunto;
-- Livros com linguagem mais amigável;
-- Os empréstimos são voltados apenas para integrantes do Leds?;
+* Organização dos títulos;
+* Acervo digital (catálogo com sinopse, comentários e avaliação de quem já o leu);
+* Sistema de cadastramento do assunto;
+* Livros com linguagem mais amigável;
+* Os empréstimos são voltados apenas para integrantes do Leds?;
 
 
-Análise de dados
+##Análise de dados
 
 Os dados apresentados auxiliaram a equipe a conhecer características dos usuários dos livros, o que seria essencial para a elaboração das personas. Personas são personagens fictícios elaborados a partir dos comportamentos observados entre os usuários, observação essa obtida através de pesquisa. 
 
@@ -80,8 +77,3 @@ O fato do atual controle do acervo ser feito exclusivamente através de um folha
 Através desta e outras análises de dados, a equipe concluiu que não só há uma demanda pelo controle do acervo por parte dos usuários, como também é uma necessidade intrínseca do próprio acervo, já que é preciso saber a quais assuntos esses livros se referem, para que sejam melhor aproveitados.
 
 Desse ponto em diante, o projeto foi nomeado provisoriamente de “JediTeca”, numa referência clara à obra de ficção que inspira o ambiente e a estrutura organizacional do Leds.
-
-
-
-
-
