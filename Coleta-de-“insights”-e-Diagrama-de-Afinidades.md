@@ -1,5 +1,3 @@
-#Coleta de “insights” e Diagrama de Afinidades
-
 Durante a apresentação de resultados das pesquisas, no dia 29/09/2015, enquanto os presentes iam contando suas experiências e impressões sobre o empréstimo de livros, e a equipe anotava, num pedaço de papel ou post-it, o que julgava ser importante. Todos os papéis foram colados na parede de forma a criar grupos de afinidade, de acordo com o teor da anotação.
 
 Depois, de cada um dos cinco grupos de afinidade (controle, organização, praticidade, interesse/tempo e local), foram escolhidos três insights que resumiam o significado daquele grupo. Os insights foram os seguintes:
