@@ -24,7 +24,7 @@ __Praticidade:__
 * Na forma como é feito o empréstimo?
 * Por considerarem os livros em formato digital mais flexíveis no uso?
 
-___Interesse e Tempo:__
+__Interesse e Tempo:__
 * Existe demanda considerável por livros de literatura técnica;
 * Existe necessidade de incentivar a leitura;
 * Leem por demanda, de acordo com a necessidade;
